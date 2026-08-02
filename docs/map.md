@@ -61,11 +61,11 @@ flowchart LR
   pressure_cash --> action_job
   pressure_cash --> action_ignore
   action_borrow --> out_debt
-  action_ignore --> out_housing
+  action_ignore -->|滞納・契約問題| out_housing
   action_job --> action_data
   action_data --> out_exploit
   out_debt --> pressure_due
-  out_debt --> out_housing
+  out_debt -->|住居費を圧迫| out_housing
   int_rules -.-> pressure_income
   int_debt -.-> pressure_due
   int_housing -.-> out_housing
@@ -73,7 +73,7 @@ flowchart LR
   int_verify -.-> action_borrow
   int_plan -.-> pressure_cash
   shock_illness --> pressure_income
-  pressure_income --> action_borrow
+  pressure_income -->|期限前に借りてしまう| action_borrow
   out_exploit --> out_restart
   out_debt --> action_job
   out_housing --> pressure_cash
