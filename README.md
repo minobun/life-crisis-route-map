@@ -60,11 +60,17 @@
 
 ```text
 README.md                          このページ(企画概要)
+data/
+  elements.csv                     ノードデータ(正本)
+  connections.csv                  エッジデータ(正本)
+  sources.csv                      出典管理表
 docs/
   roadmap.md                       プロジェクトロードマップ
+  methodology.md                   ノード・エッジ分類の定義書
+  evidence-levels.md               根拠5区分の定義書
   life_crisis_route_map_v0.1.md    マップ本体(mermaid図・読み方)
-  kumu_elements_v0.1.csv           Kumu公開用ノードデータ
-  kumu_connections_v0.1.csv        Kumu公開用エッジデータ
+  kumu_elements_v0.1.csv           Kumu公開用ノードデータ(移行前・参考)
+  kumu_connections_v0.1.csv        Kumu公開用エッジデータ(移行前・参考)
   disclaimer.md                    免責事項
   privacy.md                       プライバシー方針
 ```

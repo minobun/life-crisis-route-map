@@ -1,0 +1,2 @@
+target,search_terms,statistic,numerator,denominator,population,period,region,meaning,limitations,url,checked_date
+shock_jobloss→pressure_income,完全失業者数 収入減少,ダミー統計(サンプル行・実データではありません),0,0,ダミー: 全国の完全失業者,2020年,全国,この行はCSVの列構成を示すサンプルであり、実際の調査結果ではない,サンプル行のため数値・出典に意味はない,https://example.com/sample-source,2026-08-02
