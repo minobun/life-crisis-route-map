@@ -64,13 +64,24 @@ data/
   elements.csv                     ノードデータ(正本)
   connections.csv                  エッジデータ(正本)
   sources.csv                      出典管理表
+  backlog/                         MVP規模から退避したノード・エッジ
 docs/
   roadmap.md                       プロジェクトロードマップ
   methodology.md                   ノード・エッジ分類の定義書
   evidence-levels.md               根拠5区分の定義書
-  life_crisis_route_map_v0.1.md    マップ本体(mermaid図・読み方)
+  life_crisis_route_map_v0.1.md    旧マップ本体(mermaid図・読み方、手書き・参考)
+  map.md                           マップ図(data/のCSVから自動生成)
   kumu_elements_v0.1.csv           Kumu公開用ノードデータ(移行前・参考)
   kumu_connections_v0.1.csv        Kumu公開用エッジデータ(移行前・参考)
   disclaimer.md                    免責事項
   privacy.md                       プライバシー方針
+hypotheses/                        主要ルートの仮説文書
+scripts/
+  generate_map.py                  data/のCSVからdocs/map.mdを再生成するスクリプト
+```
+
+`docs/map.md` は `data/elements.csv`・`data/connections.csv` を更新した後、以下のコマンドで再生成する。
+
+```sh
+python3 scripts/generate_map.py
 ```
